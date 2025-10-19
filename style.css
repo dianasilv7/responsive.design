@@ -1,0 +1,95 @@
+/* Mobile primeiro - base styles (0-767px) */
+.element {
+  font-size: 14px;
+  padding: 10px;
+}
+
+/* Tablet e acima (768px+) */
+@media (min-width: 768px) {
+  .element {
+    font-size: 16px;
+    padding: 20px;
+  }
+}
+
+/* Desktop (1024px+) */
+@media (min-width: 1024px) {
+  .element {
+    font-size: 18px;
+    padding: 30px;
+  }
+}
+
+h1 {
+  /* min: 1.5rem (24px), ideal: 4vw, max: 3rem (48px) */
+  font-size: clamp(1.5rem, 4vw, 3rem);
+}
+
+/* 1. Reset base para mobile */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* 2. Navigation mobile */
+.navbar {
+  flex-direction: column;
+  text-align: center;
+  padding: 10px;
+}
+
+/* 3. Hero menor em mobile */
+.hero {
+  height: 60vh;
+  padding: 20px;
+}
+
+/* 4. Cards empilhados */
+.cards {
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* Tablet: 768px e acima */
+@media (min-width: 768px) {
+  .navbar {
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 20px 40px;
+  }
+
+  .hero {
+    height: 70vh;
+    padding: 40px;
+  }
+
+  .cards {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .card {
+    flex: 0 0 calc(50% - 10px); /* 2 colunas */
+  }
+}
+
+/* Desktop: 1024px e acima */
+@media (min-width: 1024px) {
+  .hero {
+    height: 80vh;
+  }
+
+  .card {
+    flex: 0 0 calc(33.333% - 14px); /* 3 colunas */
+  }
+
+  .container {
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  h1 {
+    font-size: clamp(2rem, 4vw, 3rem);
+  }
+}
